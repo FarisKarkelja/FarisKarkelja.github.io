@@ -83,8 +83,8 @@ export const experience: Experience[] = [
     end: "Present",
     type: "Part-time",
     points: [
-      "Evaluate and verify search results, maps and local data for relevance, accuracy and user intent, following detailed quality guidelines.",
-      "Provide structured, well-documented quality feedback used to train and refine AI-driven search and recommendation systems at scale.",
+      "Evaluate digital content and data for quality and accuracy, following detailed guidelines.",
+      "Provide structured, well-documented written feedback to support continuous quality improvement of digital services.",
     ],
   },
   {
@@ -196,7 +196,8 @@ export const education = [
     place: "Sarajevo, BA",
     start: "Sep 2019",
     end: "Jun 2023",
-    detail: "School event hosting, performing, and a German language competition.",
+    detail:
+      "School event hosting, performing, and a German language competition.",
   },
 ];
 
